@@ -1,0 +1,9 @@
+This file is not used by the Dockerfile and is not copied into any image.
+
+Changing it is a way to trigger the OCaml-General workflow
+(.github/workflows/ocaml-general.yml) and rebuild all images,
+since the workflow runs on changes under ocaml-general/ except README.md.
+
+To trigger a rebuild, append a line below with the date and the reason.
+
+2026-12-21: rebuild images with node-version "latest" to pick up Node.js v26.15.1 (CVE-2026-143945)
